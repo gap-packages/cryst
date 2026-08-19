@@ -36,6 +36,7 @@ true
 ]]></Example>
 For bug reports, suggestions and comments please use
 the issue tracker on GitHub:
-<P/>
-<URL>https://github.com/gap-packages/Cryst/issues/</URL>
+<List>
+  <Item><URL>https://github.com/gap-packages/Cryst/issues/</URL></Item>
+</List>  
 </Chapter>
