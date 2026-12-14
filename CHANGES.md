@@ -1,3 +1,7 @@
+## 4.1.33 (2026-12-14)
+
+- changed CHANGES format and FSF postal address
+
 ## 4.1.32 (2026-08-18)
 
 - fixed AffineNormalizer, which returned a proper subgroup of the affine
