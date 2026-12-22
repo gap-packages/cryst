@@ -214,7 +214,7 @@ is unique for the translation lattice.
 <Description>
 returns a basis used internally for many computations. It consists
 of the translation basis <A>B</A> of <A>S</A>, extended by further standard
-basis vectors if <A>B</A> has not full rank.
+basis vectors if <A>B</A> does not have full rank.
 <P/>
 If a generating set <A>B</A> of the translation lattice of <A>S</A> is known
 from somewhere, this knowledge can be added to <A>S</A> with
@@ -542,7 +542,7 @@ gap> W := WyckoffPositions(S);
 ]]></Example>
 In the previous example, <A>S</A> has three kinds of special points
 (the basis is empty), whose representatives all have a stabilizer 
-with the a point group in the same conjugacy class (with label 1),
+with a point group in the same conjugacy class (with label 1),
 one kind of special line (the basis has length 1), and the general
 position.
 </Description>
@@ -692,13 +692,13 @@ Wyckoff position of that vertex appears. It informs on the size of
 the <C>WyckoffStabilizer</C>, the dimension of the Wyckoff position, 
 the length of the <C>WyckoffOrbit</C> (modulo lattice translations),
 the translation and basis of a representative affine subspace, the
-isomorphims type of the <C>WyckoffStabilizer</C>, and the ConjugacyClassInfo
+isomorphism type of the <C>WyckoffStabilizer</C>, and the ConjugacyClassInfo
 of the point group <A>P</A> of the <C>WyckoffStabilizer</C>. The ConjugacyClassInfo
 lists for each conjugacy class of elements of <A>P</A> the number of that 
 class, the order, trace and determinant of its elements, and the 
 size of the class. This information is useful to identify the 
 geometric operation of the stabilizer. The isomorphism type and
-ConjugacyClassInfo may not be displayed initially. It this case,
+ConjugacyClassInfo may not be displayed initially. In this case,
 they can be obtained by left-clicking on them, or by left-clicking
 on the button labelled <A>all</A>. Unfortunately, the popup window 
 cannot be resized automatically, and since the ConjugacyClassInfo 
